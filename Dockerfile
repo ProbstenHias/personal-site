@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM ghcr.io/gohugoio/hugo:v0.171.1 AS build
+FROM --platform=$BUILDPLATFORM ghcr.io/gohugoio/hugo:v0.171.2 AS build
 USER root
 WORKDIR /src
 COPY . .
